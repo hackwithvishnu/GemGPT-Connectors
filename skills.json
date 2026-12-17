@@ -1,0 +1,34 @@
+{
+  "skills": [
+    {
+      "name": "meeting-notes",
+      "title": "Meeting notes",
+      "description": "Turn raw meeting notes or a transcript into a summary with decisions, action items and open questions.",
+      "category": "Writing",
+      "icon": "notebook-pen",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "professional-email",
+      "title": "Professional email",
+      "description": "Write or rewrite a short, polite business email with a subject line.",
+      "category": "Writing",
+      "icon": "mail",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "filmcraft-video",
+      "title": "FilmCraft video",
+      "description": "Build and export a video in FilmCraft with the FilmCraft connector.",
+      "category": "Video",
+      "icon": "clapperboard",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}

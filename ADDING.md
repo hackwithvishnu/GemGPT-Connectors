@@ -23,3 +23,9 @@
 
 A connector with the same `name` as one in GemGPT's built-in list replaces it.
 Never put secrets, company data or customer files in a connector.
+
+## Adding a skill
+
+1. Make a folder `skills/<name>/` with a `SKILL.md` that starts with a `---` block holding `name:` and `description:`.
+2. Add an entry to `skills.json` (`name`, `title`, `description`, `category`, optional `icon`, and `files`, which must list `SKILL.md`).
+3. Run `python3 tools/validate_skills.py`, then push. Staff press "Check for new skills" in GemGPT to see it.
