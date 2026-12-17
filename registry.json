@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "name": "GemGPT connectors",
+    "format": "Same as CLI-Anything's registry.json. GemGPT reads the `clis` list."
+  },
+  "clis": []
+}
