@@ -3,5 +3,16 @@
     "name": "GemGPT connectors",
     "format": "Same as CLI-Anything's registry.json. GemGPT reads the `clis` list."
   },
-  "clis": []
+  "clis": [
+    {
+      "name": "filmcraft",
+      "display_name": "FilmCraft",
+      "description": "Edit video in the FilmCraft app: create projects and sequences, import clips, place them on the timeline, add titles and transitions, and export MP4s.",
+      "requires": "FilmCraft desktop app installed (macOS)",
+      "homepage": "https://github.com/hackwithvishnu/gemgpt-connectors",
+      "install_cmd": "pip install git+https://github.com/hackwithvishnu/gemgpt-connectors.git#subdirectory=filmcraft/agent-harness",
+      "entry_point": "cli-anything-filmcraft",
+      "category": "video"
+    }
+  ]
 }
